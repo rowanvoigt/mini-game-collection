@@ -80,7 +80,114 @@ These mechanics would likely follow the structure of being introduced in a simpl
 
 ### **Code Snippets**
 
-(Put code snippets here)
+###### **Pickup Zone Code**
+```C#
+   private void Update()
+   {
+       if (transform.parent.GetComponent<Team04PlayerController>().direction == "left")
+       {
+           transform.localPosition -= transform.localPosition;
+           transform.localPosition += Vector3.left * 1.3f;
+       }
+       else if (transform.parent.GetComponent<Team04PlayerController>().direction == "right")
+       {
+           transform.localPosition -= transform.localPosition;
+           transform.localPosition += Vector3.right * 1.3f;
+       }
+
+
+   }
+
+   private void OnTriggerStay2D(Collider2D collision)
+   {
+       if (collision.gameObject.GetComponent<Team04RedBox>() != null &&
+           transform.parent.GetComponent<Team04PlayerController>().PlayerID == Team04PlayerID.Player1 &&
+           ArcadeInput.Player1.Action2.Pressed)
+       {
+           collision.gameObject.transform.parent = gameObject.transform;
+       }
+
+       if (collision.gameObject.GetComponent<Team04BlueBox>() != null &&
+           transform.parent.GetComponent<Team04PlayerController>().PlayerID == Team04PlayerID.Player2 &&
+           ArcadeInput.Player2.Action2.Pressed)
+       {
+           collision.gameObject.transform.parent = gameObject.transform;
+       }
+   }
+```
+
+###### **Example of Box Code**
+```C#
+private void Update()
+{
+    if (transform.parent != null)
+    {
+        transform.localPosition = transform.parent.localPosition - transform.parent.localPosition;
+    }
+}
+
+public void ThrowBox()
+{
+    if (GetComponentInChildren<Team04BlueBox>() != null && ArcadeInput.Player2.Action2.Pressed)
+    {
+        transform.parent = null;
+        rb2d.velocity += Vector2.one;
+    }
+}
+```
+
+###### **Player Controller Code**
+```C#
+   void Update()
+   {
+       float axisX = ArcadeInput.Players[(int)PlayerID].AxisX;
+
+       if (axisX < 0)
+       {
+           direction = "left";
+       }
+       else if (axisX > 0)
+       {
+           direction = "right";
+       }
+
+       rb.velocity = new Vector2(axisX * playerSpeed, rb.velocity.y);
+
+       if (ArcadeInput.Players[(int)PlayerID].Action1.Pressed && GroundCheck())
+       {
+           rb.velocity = new Vector2(rb.velocity.x, jumpSpeed);
+       }
+
+       if(ArcadeInput.Player1.Action2.Pressed == true && GetComponentInChildren<Team04RedBox>() != null) 
+       {
+           GetComponentInChildren<Team04RedBox>().ThrowBox();
+       }
+
+       if (ArcadeInput.Player2.Action2.Pressed == true && GetComponentInChildren<Team04BlueBox>() != null)
+       {
+           GetComponentInChildren<Team04BlueBox>().ThrowBox();
+       }
+   }
+
+   private void OnValidate()
+   {
+       rb = GetComponent<Rigidbody2D>();
+   }
+
+   bool GroundCheck()
+   {
+       bool check = Physics2D.Raycast(transform.position, Vector2.down,
+           groundCheckLength, groundLayer);
+
+       return check;
+   }
+
+   private void OnDrawGizmosSelected()
+   {
+       Gizmos.color = Color.green;
+       Gizmos.DrawLine(transform.position, transform.position + Vector3.down * groundCheckLength);
+   }
+```
 ***
 
 ### **Prototype Progression**
