@@ -1,6 +1,7 @@
 ### **Intro**
 
-(Basic intro stating overall vision for the project)
+In this prototype, we are testing the fun factor of physics-based co-op puzzles, where each player can only interact with one of two colours of boxes. While this formula has been done before, we want to try adding physics to see if this enhances the experience through an added element of dynamic unpredictability and problem-solving. 
+
 ***
 ### **Technology**
 
@@ -55,12 +56,12 @@ Our main goal with this gameplay loop is to create an environment where players 
 
 ### **Aesthetics**
 
-(Discuss aesthetics and how that helps enhance the game experience)
+For the visual style of our prototype, we wish to give off an inviting, playful, and bubbly mood to enhance this wacky physics-driven experience. Since this is a co-op puzzle game, we want the game world to be fun and welcoming, invoking a serene, calming sense in the player. This will hopefully also help to keep players feeling less irritated or frustrated while they attempt to solve each puzzle, as they are surrounded by peaceful, colourful scenes. The vibrant levels will additionally reinforce friendship and working together, as players navigate through a pleasing and charming world. The scenes are lighthearted, which reflects the easy-going nature of solving puzzles together. 
 ***
 
-### **Characters**
+### **Level Progression**
 
-(Discuss what characters the players control- what are their roles in the world, what are they trying to do, what are their motivations?)
+(Discuss how the levels will progress, as well as how that progression might play out in the bigger picture)
 ***
 
 ### **Sources**
