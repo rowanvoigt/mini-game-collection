@@ -9,7 +9,7 @@ In this prototype, we are testing the fun factor of physics-based co-op puzzles,
 
 - Coding language: C#
 
-- Assets: Provided by faculty
+- Assets: Provided by faculty, sourced from [Kenney](https://kenney.nl/)
 
 - Repository host: GitHub
 ***
