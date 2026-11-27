@@ -15,18 +15,20 @@ EditorBuildSettings:
     path: Assets/Scenes/debug-input.unity
     guid: 5ddce4e5e9d19ae4d8221bbfc8f105c7
   - enabled: 1
-    path: Assets/Scenes/debug-scene-select.unity
-    guid: df736276ae4fe924cb0cde4c586d4c47
-  - enabled: 1
     path: Assets/Scenes/infinite-play.unity
     guid: c0971ec15f203f5428a0c35bfa476279
   - enabled: 1
+    path: Assets/2026/Team04/Scenes/2026-team04-dscene.unity
+    guid: 675ad8c3c93734d448a99d9a8435ecb6
+  - enabled: 1
+    path: Assets/Scenes/debug-scene-select.unity
+    guid: df736276ae4fe924cb0cde4c586d4c47
+  - enabled: 1
     path: Assets/Scenes/main-menu.unity
     guid: f378c73fe4c4deb4fa8af3319532aa88
-  - enabled: 1
+  - enabled: 0
     path: Assets/2024/Team00/Scenes/2024-team00-game.unity
     guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 1
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 9e7be553448fa2546aea5752021cbcf7,
       type: 2}
