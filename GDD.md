@@ -1,8 +1,8 @@
 ### **Intro**
 
 In this prototype, we are testing the fun factor of physics-based co-op puzzles, where each player can only interact with one of two colours of boxes. While this formula has been done before, we want to try adding physics to see if this enhances the experience through an added element of dynamic unpredictability and problem-solving. 
-
 ***
+
 ### **Technology**
 
 - Game engine: Unity (v2022.3.62f2)
@@ -28,7 +28,7 @@ We want to test out whether or not working together in a physics-based environme
 
 ###### **Objective Statement Answer**
 
-(Discuss the answer to our question once our prototype is complete)
+We believe that, yes, the combination of physics systems with colour-coded co-op puzzle platforming does work well. The physics system lends itself to a fun and unpredictable cycle of trial and error that would otherwise be missing from a game such as this. Physics tend to produce somewhat silly results, which works very well for a co-op game. The physics also have the potential to add another layer of problem solving to puzzles. Players will need to be knowledgeable in regards to how objects behave and what actions they will need to pull off using the game's physics system, in order to achieve the desired outcome. 
 ***
 
 ### **Design Rationale**
@@ -61,12 +61,21 @@ For the visual style of our prototype, we wish to give off an inviting, playful,
 
 ### **Level Progression**
 
-(Discuss how the levels will progress, as well as how that progression might play out in the bigger picture)
+The levels in our prototype mainly serve to test the functionality and fun factor of physics within this co-op puzzle platformer formula. Players will need to consider how to stack the boxes on top of each other, and in which order, to progress. 
+
+In the larger picture, these would likely be tutorial levels, showing the player how colours interact with each other, and how the physics behave. While these beginner levels exemplify using stacking and height as a form of playing with physics, later levels would eventually require more complex maneuvers, such are more difficult scenarios to do with height, or new mechanics like throwing. 
+
+These mechanics would likely follow the structure of being introduced in a simple way where players learn the basics, before moving onto more intricate scenarios that require more outlandish solutions. Then, more mechanics would be introduced on their own through the same progression, before multiple mechanics are combined into one puzzle. Puzzles which combine multiple mechanics would be the most difficult, testing players' knowledge on how to use each mechanic individually with the physics system, as well as teaching players how to combine those mechanics using physics.  
 ***
 
 ### **Sources**
 
-(Put sources here for coding and assets (if we use extra assets))
+###### **Coding Sources**
+- Assignment 1 (_Applications of Game Engines_, GAME-10009): 2D Player Controller
+
+###### **Asset Sources**
+- [Rolling Ball Assets from Kenney, licensed under Creative Commons CC0](https://kenney.nl/assets/rolling-ball-assets)
+- [New Platformer Pack from Kenney, licensed under Creative Commons CC0](https://kenney.nl/assets/new-platformer-pack)
 ***
 
 ### **Code Snippets**
