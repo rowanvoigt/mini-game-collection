@@ -192,7 +192,13 @@ public void ThrowBox()
 
 ### **Prototype Progression**
 
-(List scrapped ideas & changed ideas, along with documentation photos/screenshots)
+###### **Scrapped Ideas**
+- During the conceptualization of our prototype, one idea we had was a timing-based series of challenges, similar to the minigame _Megaton Punch_ from _Kirby Superstar_ (1996). This would see players competing against each other to time various quick-time events as accurately as possible. We ultimately went forward with a cooperative experience, as we figured that could make our prototype stand out more, as opposed to a competitive game.
+- We had originally planned to incorporate a level reset button, to make replayability much easier, however we deemed this to be a relatively unimportant feature compared to the other work we needed to do.
+
+###### **Changed Ideas**
+- Earlier on in development, we had intended for the prototype to take place throughout one larger level. However, we made the decision to switch to two smaller levels, as this was easier to develop, and the bite-sized nature of the levels lends itself more to a short, arcade-like experience with speedy gameplay and easy replayability.
+
 ***
 
 ### **Documentation Photos**
